@@ -1,0 +1,115 @@
+.forecast-panel { 
+    flex: 0 0 auto; 
+    min-height: 440px; 
+    padding: 12px; 
+    display: flex; 
+    flex-direction: column; 
+
+}
+
+
+.daily-forecast { 
+    display: grid;
+    grid-auto-flow: column;
+    align-items: center;
+    justify-content: space-between;
+}
+.section-heading { 
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between; 
+    gap: 10px; 
+}
+.section-heading h2, .section-heading h3, .highlights h2 { 
+    font-family: Manrope,sans-serif; 
+    font-size: 15px; 
+    font-weight: 600; 
+    margin: 0; 
+}
+.section-heading h3 span { 
+    color: var(--color-text-steel); 
+    padding: 0 3px; 
+}
+.daily-list { 
+    
+    flex: 0 0 auto; 
+    min-height: 0; 
+    display: flex; 
+    flex-direction: column;
+    gap: 25px; 
+    margin-top: 25px; 
+    overflow-x: auto; 
+}
+.daily-card { 
+    min-width: 200px; 
+    min-height: 60px; 
+    border: 1px solid var(--color-border-medium); 
+    border-radius: 12px; 
+    background: linear-gradient(180deg, var(--color-gradient-start), var(--color-gradient-end)); 
+    display: flex; 
+    flex-direction: row; 
+    align-items: center; 
+    
+    padding: 8px 3px; 
+    cursor: pointer;
+    transition: background-color 0.5 ease;
+}
+.daily-card:hover{
+    background: linear-gradient(180deg, var(--color-gradient-start), var(--color-gradient-end-transparent)); 
+}
+
+.daily-card > span { 
+    font-size: 15px; 
+    color: var(--color-text-soft); 
+    white-space: nowrap; 
+    padding: 0 10px;
+}
+.daily-card strong { 
+    font-size: 13px; 
+    font-weight: 500; 
+    padding: 0 10px;
+}
+.daily-card small { 
+    color: var(--color-text-secondary); 
+    font-size: 11px; 
+    padding: 0 10px;
+}
+.daily-card strong span, .daily-card small span { 
+    color: var(--color-text-tertiary); 
+}
+.forecast-empty { 
+    color: var(--muted); 
+    font-size: 12px; 
+    margin-top: 24px; 
+}
+
+.daily-sun{
+    height: 100%;
+    background: var(--panel-soft);
+    padding: 4px 16px;
+    border-radius: 16px;
+    margin-right: 10px;
+}
+
+.daily-sun p{
+    font-size: 20px;
+    color: var(--color-text-secondary); 
+    font-weight: 300;
+    margin: 20px 0;
+}
+
+.daily-sun dd{
+    font-size: 40px;
+    text-align: center;
+    margin: 0 10px;
+}
+
+.forecast-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.forecast-day {
+  width: 110px;
+}

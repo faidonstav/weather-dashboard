@@ -1,0 +1,8 @@
+.rain-chart { flex: 1; display: flex; flex-direction: column;  min-height: 94px; justify-content: center;}
+.rain-reading { display: flex; align-items: baseline; gap: 7px; }
+.rain-reading strong { font-family: Manrope,sans-serif; font-size: 45px; font-weight: 500; }
+.rain-reading span, .rain-amount span { color: var(--color-text-gray); font-size: 11px; }
+.rain-probability-track { height: 5px; margin: 8px 0; overflow: hidden; border-radius: 5px; background: var(--color-track); }
+.rain-probability-track span { display: block; height: 100%; border-radius: inherit; background: var(--color-accent-blue-light); transition: width .2s ease; }
+.rain-amount { display: flex; justify-content: space-between; align-items: baseline; }
+.rain-amount strong { font-size: 13px; font-weight: 500; }

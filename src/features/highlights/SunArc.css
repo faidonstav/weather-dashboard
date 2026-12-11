@@ -1,0 +1,74 @@
+.sun-arc-wrap {
+  position: relative;
+  width: 100%;
+  max-width: 200px;
+  margin: 0 auto;
+}
+
+.sun-arc {
+  width: 100%;
+  display: block;
+  overflow: visible;
+}
+
+.sun-horizon {
+  stroke: var(--color-white-25);
+  stroke-width: 1;
+}
+
+.sun-path-done {
+  fill: none;
+  stroke: var(--color-accent-amber);
+  stroke-width: 2.5;
+}
+
+.sun-path-left {
+  fill: none;
+  stroke: var(--color-accent-amber);
+  stroke-width: 2;
+  stroke-dasharray: 5 5;
+}
+
+.sun-dot {
+  fill: var(--color-accent-yellow);
+  stroke: var(--color-text-white);
+  stroke-width: 2;
+}
+
+.sun-time-label {
+  position: absolute;
+  transform: translate(-50%, -190%);
+  padding: 3px 8px;
+  border-radius: 8px;
+  font-size: 12px;
+  white-space: nowrap;
+  background: var(--color-white-12);
+}
+
+.sun-info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  width: 250px;
+}
+
+.sun-info div {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.sun-info-right {
+  align-items: flex-end;
+}
+
+.sun-info small {
+  opacity: 0.7;
+}
+
+.sun-card{
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}

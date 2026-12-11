@@ -1,0 +1,135 @@
+.highlights h2 { 
+    margin: 0px 0 9px; 
+}
+.highlight-grid { 
+    display: grid; 
+    grid-template-columns: repeat(3,minmax(0,1fr)); 
+    gap: 10px; 
+}   
+
+.humidity-card { 
+    align-items: center; 
+    text-align: center; 
+}
+.humidity-card .mini-card-title { 
+    align-self: stretch; 
+}
+
+.humidity-details{
+    display: grid;
+    align-items: end;
+    justify-content: center;
+    height: 100%;
+    gap: 50px;
+    grid-auto-flow: column;
+    align-content: center;
+}
+.humidity-art {
+    position: relative; 
+    display: grid; 
+    align-content: center;
+    place-items: center; 
+    width: 100%; 
+    height: 42px; 
+    margin: 8px 0 3px; 
+    color: var(--color-text-blue-gray); 
+}
+.humidity-art > svg:first-child { 
+    width: 70px; 
+    height: 70px; 
+    filter: drop-shadow(0 0 8px var(--color-shadow-blue)); 
+}
+.humidity-drop { 
+    position: absolute; 
+    top: 25px; 
+    left: calc(50% + 12px); 
+    width: 25px; 
+    height: 25px; 
+    color: var(--color-text-blue); 
+    fill: var(--color-text-blue); 
+    stroke: var(--color-text-ice); 
+}
+.humidity-reading { 
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    gap: 1px; 
+}
+.humidity-reading strong { 
+    font-family: Manrope,sans-serif; 
+    font-size: 45px; 
+    line-height: 1; 
+    font-weight: 600; 
+}
+.humidity-reading small { 
+    margin-left: 2px; 
+    color: var(--color-text-muted-light); 
+    font-size: 15px; 
+    font-weight: 500; 
+}
+.humidity-reading > span { 
+    color: var(--color-text-tertiary); 
+    font-size: 9px; 
+}
+
+.uv-content { 
+    position: relative; 
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    justify-content: center;
+    min-height: 105px; 
+}
+.uv-gauge { 
+    width: 100%; 
+    max-width: 190px; 
+    margin-top: 10px; 
+}
+.uv-value { 
+    position: absolute; 
+    top: 50%; 
+    left: 50%; 
+    transform: translate(-50%,-25%); 
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    gap: 1px; 
+}
+.uv-value strong { 
+    font-size: 20px; 
+    font-weight: 500; 
+}
+.uv-value span { 
+    font-size: 17px; 
+}
+.uv-label{
+    font-size: 13px;
+    margin-top: 10px;
+    color: var(--color-text-tertiary); 
+}
+
+.main-weather__stats { 
+    display: grid; 
+    margin: 20px 10px; 
+    padding: 4px 16px; 
+    border-radius: 16px; 
+    background: var(--panel-soft); 
+}
+.main-weather__stats > div { 
+    display: flex; 
+    align-items: baseline; 
+    justify-content: space-between; 
+    gap: 12px; 
+    padding: 10px 0; 
+}
+.main-weather__stats > div + div { 
+    border-top: 1px solid var(--line); 
+}
+.main-weather__stats dt { 
+    color: var(--muted); font-size: 14px; 
+}
+.main-weather__stats dd { 
+    margin: 0; 
+    font-size: 15px; 
+    font-weight: 600; 
+}
