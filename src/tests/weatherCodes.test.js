@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { getWeatherInfo } from "../src/utils/weatherCodes";
+import { getWeatherInfo } from "../utils/weatherCodes";
 
 describe("getWeatherInfo", () => {
   it("returns Clear sky for weather code 0", () => {

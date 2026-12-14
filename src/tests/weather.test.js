@@ -3,7 +3,7 @@ import {
   searchCities,
   getForecast,
   getCapitalsWeather,
-} from "../src/api/weather";
+} from "../api/weather";
 
 afterEach(() => {
   vi.unstubAllGlobals();
