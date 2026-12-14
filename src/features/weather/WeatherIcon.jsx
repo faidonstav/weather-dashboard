@@ -1,5 +1,4 @@
 import { Sun, CloudRain, CloudLightning, Wind, CloudSun, Snowflake } from "lucide-react";
-import React from "react";
 import "./weather.css"
 
 function WeatherIcon({ type = "cloud", size = 22 }) {

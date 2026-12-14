@@ -1,4 +1,3 @@
-import React from "react";
 import { Menu, Bookmark } from "lucide-react";
 import SearchBox from "../features/search/SearchBox";
 import MainWeather from "../features/weather/MainWeather";
@@ -13,6 +12,7 @@ function Dashboard({
   onSearchChange,
   onSearch,
   searchLoading,
+  error,
   isSelectedCitySaved,
   onSaveCity,
   selectedCity,
@@ -32,6 +32,7 @@ function Dashboard({
           onSearch={onSearch}
           loading={searchLoading}
         />
+        {error && <p className="dashboard-error" role="alert">{error}</p>}
         <button
           className="save-Btn"
           onClick={onSaveCity}

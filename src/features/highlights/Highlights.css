@@ -7,71 +7,359 @@
     gap: 10px; 
 }   
 
-.humidity-card { 
-    align-items: center; 
-    text-align: center; 
+/* Highlight Card */ 
+.highlight-card { 
+    min-width: 0;
+    min-height: 145px; 
+    padding: 12px; 
+    border-radius: 21px; 
+    background: var(--panel); 
+    display: flex; 
+    flex-direction: column; 
 }
+.mini-card-title { 
+    display: flex; 
+    align-items: center; 
+    gap: 6px; 
+    color: var(--color-text-light); 
+    font-size: 12px; 
+}
+.mini-card-title svg { 
+    color: var(--color-text-sky); 
+}
+
+
+/* Temp flow */
+.day-curve-svg {
+  width: 100%;
+  display: block;
+  overflow: visible;
+}
+
+.curve-line { 
+  fill: none;
+  stroke: var(--color-accent-blue);
+  stroke-width: 2.5;
+  stroke-linecap: round;
+}
+
+.dot-max {
+  fill: var(--color-accent-coral);
+}
+
+.dot-min {
+  fill: var(--color-accent-blue);
+}
+
+.dot-now {
+  fill: var(--color-charcoal);
+  stroke: var(--color-text-white);
+  stroke-width: 3;
+}
+
+.now-line {
+  stroke: var(--color-white-25);
+  stroke-width: 1;
+  stroke-dasharray: 3 3;
+}
+
+.curve-label {
+  fill: var(--color-text-white);
+  font-size: 12px;
+}
+
+.curve-time {
+  fill: var(--color-white-50);
+  font-size: 10px;
+}
+
+.day-curve-info {
+  display: flex;
+  justify-content: end;
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+.day-curve-info span {
+  opacity: 0.7;
+}
+
+/* Sun Arc */
+.sun-card{
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.sun-arc-wrap {
+  position: relative;
+  width: 100%;
+  max-width: 200px;
+  margin: 0 auto;
+}
+
+.sun-arc {
+  width: 100%;
+  display: block;
+  overflow: visible;
+}
+
+.sun-horizon {
+  stroke: var(--color-white-25);
+  stroke-width: 1;
+}
+
+.sun-path-done {
+  fill: none;
+  stroke: var(--color-accent-amber);
+  stroke-width: 2.5;
+}
+
+.sun-path-left {
+  fill: none;
+  stroke: var(--color-accent-amber);
+  stroke-width: 2;
+  stroke-dasharray: 5 5;
+}
+
+.sun-dot {
+  fill: var(--color-accent-yellow);
+  stroke: var(--color-text-white);
+  stroke-width: 2;
+}
+
+.sun-time-label {
+  position: absolute;
+  transform: translate(-50%, -190%);
+  padding: 3px 8px;
+  border-radius: 8px;
+  font-size: 12px;
+  white-space: nowrap;
+  background: var(--color-white-12);
+}
+
+.sun-info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  width: 250px;
+}
+
+.sun-info div {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.sun-info-right {
+  align-items: flex-end;
+}
+
+.sun-info small {
+  opacity: 0.7;
+}
+
+/* Rain Chart */
+.rain-chart { 
+    flex: 1; 
+    display: flex; 
+    flex-direction: column;  
+    min-height: 94px; 
+    justify-content: center;
+}
+.rain-reading { 
+    display: flex; 
+    align-items: baseline; 
+    gap: 7px; 
+}
+.rain-reading strong { 
+    font-family: Manrope,sans-serif; 
+    font-size: 45px; 
+    font-weight: 500; 
+}
+.rain-reading span, 
+.rain-amount span { 
+    color: var(--color-text-gray); 
+    font-size: 11px; 
+}
+.rain-probability-track {
+    height: 5px; 
+    margin: 8px 0; 
+    overflow: hidden; 
+    border-radius: 5px; 
+    background: var(--color-track); 
+}
+.rain-probability-track span { 
+    display: block; 
+    height: 100%; 
+    border-radius: inherit; 
+    background: var(--color-accent-blue-light); 
+    transition: width .2s ease;
+}
+.rain-amount { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: baseline; 
+}
+.rain-amount strong { 
+    font-size: 13px; 
+    font-weight: 500; 
+}
+
+/* Wind Compass */
+.wind-compass {
+  position: relative;
+  width: 150px;
+  height: 150px;
+  margin: 0 auto;
+  margin-left: 60px;
+}
+
+.wind-ticks {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.tick {
+  stroke: var(--color-white-35);
+  stroke-width: 1.5;
+}
+
+.wind-label {
+  position: absolute;
+  padding: 2px 4px;
+  font-size: 12px;
+  font-weight: 600;
+  background: var(--color-panel-deep);
+}
+
+.wind-n { top: -5px;    left: 50%; transform: translateX(-50%); }
+.wind-s { bottom: -5px; left: 50%; transform: translateX(-50%); }
+.wind-w { left: -5px;   top: 50%;  transform: translateY(-50%); }
+.wind-e { right: -2px;  top: 50%;  transform: translateY(-50%); }
+
+.wind-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 80px;
+  height: 80px;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--color-white-08);
+  box-shadow: inset 0 -3px 0 var(--color-accent-blue);
+}
+
+.wind-center strong {
+  font-size: 28px;
+  line-height: 1;
+}
+
+.wind-center small {
+  font-size: 11px;
+  opacity: 0.7;
+}
+
+.wind-pointer {
+  position: absolute;
+  inset: 0;
+  transition: transform 0.6s ease;
+}
+
+.wind-arrow {
+  position: absolute;
+  top: 14px;
+  left: 50%;
+  width: 14px;
+  height: 14px;
+  margin-left: -7px;
+  background: var(--color-accent-blue);
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
+}
+
+/* Humidity Card */
+.humidity-card {
+  --level-color: var(--color-accent-blue);
+  --level-bg: var(--color-blue-15);
+  align-items: center; 
+  text-align: center; 
+}
+
 .humidity-card .mini-card-title { 
     align-self: stretch; 
 }
 
-.humidity-details{
-    display: grid;
-    align-items: end;
-    justify-content: center;
-    height: 100%;
-    gap: 50px;
-    grid-auto-flow: column;
-    align-content: center;
-}
-.humidity-art {
-    position: relative; 
-    display: grid; 
-    align-content: center;
-    place-items: center; 
-    width: 100%; 
-    height: 42px; 
-    margin: 8px 0 3px; 
-    color: var(--color-text-blue-gray); 
-}
-.humidity-art > svg:first-child { 
-    width: 70px; 
-    height: 70px; 
-    filter: drop-shadow(0 0 8px var(--color-shadow-blue)); 
-}
-.humidity-drop { 
-    position: absolute; 
-    top: 25px; 
-    left: calc(50% + 12px); 
-    width: 25px; 
-    height: 25px; 
-    color: var(--color-text-blue); 
-    fill: var(--color-text-blue); 
-    stroke: var(--color-text-ice); 
-}
-.humidity-reading { 
-    display: flex; 
-    flex-direction: column; 
-    align-items: center; 
-    gap: 1px; 
-}
-.humidity-reading strong { 
-    font-family: Manrope,sans-serif; 
-    font-size: 45px; 
-    line-height: 1; 
-    font-weight: 600; 
-}
-.humidity-reading small { 
-    margin-left: 2px; 
-    color: var(--color-text-muted-light); 
-    font-size: 15px; 
-    font-weight: 500; 
-}
-.humidity-reading > span { 
-    color: var(--color-text-tertiary); 
-    font-size: 9px; 
+.humidity-card[data-level="low"] {
+  --level-color: var(--color-accent-amber);
+  --level-bg: var(--color-amber-15);
+  margin-top: 15px;
 }
 
+.humidity-card[data-level="normal"] {
+  --level-color: var(--color-accent-green);
+  --level-bg: var(--color-green-15);
+  margin-top: 15px;
+}
+
+.humidity-card[data-level="high"] {
+  --level-color: var(--color-accent-blue);
+  --level-bg: var(--color-blue-15);
+  margin-top: 15px;
+}
+
+.humidity-main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 12px 0;
+}
+
+.humidity-icon {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: var(--level-color);
+  background: var(--level-bg);
+}
+
+.humidity-icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.humidity-value {
+  font-size: 45px;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.humidity-pill {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  color: var(--level-color);
+  background: var(--level-bg);
+}
+
+.humidity-hint {
+  margin: 8px 0 0;
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+/* Uv Gauge */
 .uv-content { 
     position: relative; 
     display: flex; 
@@ -108,28 +396,3 @@
     color: var(--color-text-tertiary); 
 }
 
-.main-weather__stats { 
-    display: grid; 
-    margin: 20px 10px; 
-    padding: 4px 16px; 
-    border-radius: 16px; 
-    background: var(--panel-soft); 
-}
-.main-weather__stats > div { 
-    display: flex; 
-    align-items: baseline; 
-    justify-content: space-between; 
-    gap: 12px; 
-    padding: 10px 0; 
-}
-.main-weather__stats > div + div { 
-    border-top: 1px solid var(--line); 
-}
-.main-weather__stats dt { 
-    color: var(--muted); font-size: 14px; 
-}
-.main-weather__stats dd { 
-    margin: 0; 
-    font-size: 15px; 
-    font-weight: 600; 
-}

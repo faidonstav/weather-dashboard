@@ -1,6 +1,5 @@
 import { readFile, writeFile } from "node:fs/promises";
 import capitals from "./data/capitals.js";
-import { FastForward } from "lucide-react";
 
 const CHUNK_SIZE = 100;
 const REFRESH_MS = 60 * 60 * 1000; 

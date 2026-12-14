@@ -1,5 +1,4 @@
-import React from "react";
-import "./HumidityCard.css";
+import "./Highlights.css";
 
 const iconProps = {
   width: 24,

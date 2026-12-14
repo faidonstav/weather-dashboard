@@ -1,5 +1,4 @@
-import React from "react";
-import "./DayCurve.css"
+import "./Highlights.css";
 
 const W = 300;
 const H = 160;

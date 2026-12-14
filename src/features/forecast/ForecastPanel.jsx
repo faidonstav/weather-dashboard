@@ -1,11 +1,9 @@
 import { getWeatherInfo } from "../../utils/weatherCodes";
-import React, { useState } from "react";
-import "./ForecastPanel.css"
+import './Forecast.css';
 import TempRange from "./TempRange";
 import WeatherIcon from "../weather/WeatherIcon";
+
 function ForecastPanel({ weather, loading }) {
-  const [selectedDayIndex, setSelectedDayIndex] = useState(0);
-  
   if(!weather) return null;
   const daily = weather.daily;
   const { temperature_2m_max, temperature_2m_min } = weather.daily;

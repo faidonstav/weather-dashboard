@@ -1,5 +1,5 @@
-import React, { useEffect, useState, useRef } from "react";
-import { MapContainer, TileLayer, Marker, Popup, Tooltip } from 'react-leaflet';
+import { useEffect, useState, useRef } from "react";
+import { MapContainer, TileLayer, Marker, Popup } from 'react-leaflet';
 import { useMap, useMapEvents } from "react-leaflet";
 import "leaflet/dist/leaflet.css";
 import { getCapitalsWeather } from "../api/weather";
@@ -147,7 +147,7 @@ function GlobalMap({ onCitySelect }) {
 
         fetchWeather();
 
-        const interval = setInterval(fetchWeather, 5 * 60 * 1000); // 
+        const interval = setInterval(fetchWeather, 5 * 60 * 1000);
 
         return () => {
             cancelled = true;
@@ -155,10 +155,6 @@ function GlobalMap({ onCitySelect }) {
         };
 
     }, []);
-
-      const handleCityClick = (city) => {
-    onCitySelect(city);
-  };
 
     return (
         <div className="global-map" aria-busy={loading}>
@@ -168,6 +164,7 @@ function GlobalMap({ onCitySelect }) {
             <h1>Global Map</h1>
             <p>Explore the world and view weather information for different locations.</p>
         </div>
+        {error && <p className="map-error" role="alert">{error}</p>}
         <div className="map-container" style={{height: "90%"}}>
         <MapContainer center={defaultCenter} zoom={5} minZoom={2} maxZoom={10} scrollWheelZoom={true} style={{ height: "100%", width: "100%", borderRadius: "8px" }}>
             <TileLayer

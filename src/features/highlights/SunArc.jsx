@@ -1,5 +1,4 @@
-import React from "react";
-import "./SunArc.css";
+import "./Highlights.css";
 
 const formatTime = (iso) =>
   new Date(iso).toLocaleTimeString("en-US", {
@@ -12,7 +11,6 @@ function SunArc({ sunrise, sunset, now }) {
   const end = new Date(sunset).getTime();
   const current = new Date(now).getTime();
 
-  // 0 = sunrise, 1 = sunset
   const progress = Math.min(Math.max((current - start) / (end - start), 0), 1);
 
   const cx = 100;

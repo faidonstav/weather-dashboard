@@ -1,5 +1,4 @@
-import React from 'react';
-import './HourlyForecast.css';
+import './Forecast.css';
 import WeatherIcon from '../weather/WeatherIcon';
 import { getWeatherInfo } from '../../utils/weatherCodes';
 

@@ -1,5 +1,4 @@
-import React from "react";
-import "./WindCompass.css";
+import "./Highlights.css";
 
 function WindCompass({ speed, direction }) {
   const ticks = Array.from({ length: 72 }, (_, i) => i * 5);

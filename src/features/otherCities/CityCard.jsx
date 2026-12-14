@@ -1,4 +1,3 @@
-import React from "react";
 import WeatherIcon from "../weather/WeatherIcon";
 import './OtherCities.css'
 

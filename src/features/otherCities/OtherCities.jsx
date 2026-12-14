@@ -1,7 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
 import CityCard from "./CityCard";
-import { ArrowUpRight} from "lucide-react";
-import React from "react";
 import { getForecast } from "../../api/weather";
 import { getWeatherInfo } from "../../utils/weatherCodes";
 import "./OtherCities.css"

@@ -1,4 +1,4 @@
-import React, {useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import Sidebar from "./components/Sidebar";
 import {searchCities, getForecast} from "./api/weather";
 import GlobalMap from "./pages/GlobalMap";
@@ -189,6 +189,7 @@ export default function App() {
               onSearchChange={setSearch}
               onSearch={handleSearch}
               searchLoading={searchLoading}
+              error={error}
               isSelectedCitySaved={isSelectedCitySaved}
               onSaveCity={handleSaveCity}
               selectedCity={selectedCity}

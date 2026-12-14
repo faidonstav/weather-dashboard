@@ -1,4 +1,3 @@
-import React from "react";
 import {getWeatherInfo} from "../utils/weatherCodes";
 
 function Saved({ savedCities, onSelectCity, onRemoveCity}) {

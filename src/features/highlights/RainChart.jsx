@@ -1,5 +1,4 @@
-import React from "react";
-import "./RainChart.css"
+import "./Highlights.css";
 
 function RainChart({ probability, amount }) {
   const chance = Number.isFinite(probability) ? Math.round(probability) : null;

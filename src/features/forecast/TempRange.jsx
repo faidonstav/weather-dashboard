@@ -1,5 +1,4 @@
-import React from "react";
-import "./TempRange.css"
+import './Forecast.css';
 
 function TempRange({ min, max, weekMin, weekMax }) {
   const total = weekMax - weekMin || 1;

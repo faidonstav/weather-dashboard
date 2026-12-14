@@ -1,0 +1,116 @@
+/* Forecast Panel */
+.forecast-panel { 
+    flex: 0 0 auto; 
+    min-height: 440px; 
+    padding: 12px; 
+    display: flex; 
+    flex-direction: column; 
+}
+
+.section-heading h3 {  
+    font-family: Manrope,sans-serif; 
+    font-size: 15px; 
+    font-weight: 600; 
+    margin: 0; 
+}
+
+.daily-forecast { 
+    display: grid;
+    grid-auto-flow: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.daily-list { 
+    flex: 0 0 auto; 
+    min-height: 0; 
+    display: flex; 
+    flex-direction: column;
+    gap: 25px; 
+    margin-top: 25px; 
+    overflow-x: auto; 
+}
+
+.forecast-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.forecast-day {
+  width: 110px;
+}
+
+.forecast-empty { 
+    color: var(--muted); 
+    font-size: 12px; 
+    margin-top: 24px; 
+}
+
+/* Temp Range */
+.temp-range {
+  flex: 1;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.temp-low,
+.temp-high {
+  width: 32px;
+  text-align: center;
+}
+
+.temp-track {
+  position: relative;
+  flex: 1;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--color-white-15);
+  min-width: 150px;
+}
+
+.temp-bar {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  border-radius: 3px;
+  background: var(--color-text-snow-muted);
+}
+
+/* Hourly Forecast */
+.hourly-forecast-panel{
+    background-color: var(--panel);
+    border-radius: 23px;
+    border: 1px solid var(--color-border-light);
+    padding: 12px;
+}
+
+h2{
+    font-size: 15px;
+    font-weight: 600;
+    margin:0;
+    margin-bottom: 15px;
+}
+
+.hourly-forecast-list{
+    display: flex;
+    justify-content: space-between;
+}
+
+.hourly-item{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 90px;
+    border-radius: 12px;
+    border: 1px solid var(--color-white-25);
+        background: var(--color-black-28);
+    backdrop-filter: blur(8px);
+}
+
+.hourly-forecast-list > :first-child{
+    background-color: var(--panel-soft);
+}
+

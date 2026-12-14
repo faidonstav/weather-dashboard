@@ -1,5 +1,4 @@
 import { LayoutDashboard, MapPin, Bookmark, Moon, Sun } from "lucide-react";
-import React from "react";
 import "./Sidebar.css"
 
 function Sidebar({ active, setActive, open, close, theme, onToggleTheme }) {
