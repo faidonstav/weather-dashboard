@@ -4,6 +4,8 @@ A responsive React weather dashboard. Search any city in the world, see current 
 
 Weather data comes from [Open-Meteo](https://open-meteo.com/). The world map's temperatures are fetched and cached by a small Node/Express backend, so the browser never has to request hundreds of locations itself.
 
+**Live Demo:** (https://weather-dashboard-lyart-gamma.vercel.app/) 
+
 ## Table of contents
 
 - [Features](#features)
